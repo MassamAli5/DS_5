@@ -1,0 +1,4 @@
+Model,Critical_period,Actual_phosphate,Predicted_phosphate,Maximum_absolute_error
+Persistence,2024-12-01,0.036,0.086,0.049999999999999996
+Seasonal-naive,2015-10-01,0.036,0.118,0.08199999999999999
+Ridge regression,2015-10-01,0.036,0.09852178953504452,0.06252178953504453

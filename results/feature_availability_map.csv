@@ -1,0 +1,8 @@
+Variable,Role,Availability_time,Evidence,Restriction
+month,Calendar information,Known in advance,Calendar date,Allowed
+month_sin,Ridge predictor,Known in advance,Calendar transformation,Allowed
+month_cos,Ridge predictor,Known in advance,Calendar transformation,Allowed
+Historical phosphate,Persistence predictor,Documented release-date proxy,HOT release metadata,Availability before origin
+Previous-year phosphate,Seasonal-naive predictor,Documented release-date proxy,HOT release metadata,Availability before origin
+Monthly phosphate,Training label,Month completion and documented release,HOT release metadata,Availability before origin
+Future phosphate,Evaluation label,After forecast month and release,Observed monthly phosphate,Evaluation only

@@ -1,0 +1,62 @@
+/* Main document formatting */
+body {
+    font-family: "Times New Roman", serif;
+    font-size: 12pt;
+    color: black;
+    line-height: 1.5;
+    text-align: justify;
+}
+
+/* Main headings */
+h1 {
+    font-family: "Times New Roman", serif;
+    font-size: 14pt;
+    font-weight: bold;
+    color: black;
+}
+
+/* Subheadings */
+h2, h3, h4 {
+    font-family: "Times New Roman", serif;
+    font-size: 12pt;
+    font-weight: bold;
+    color: black;
+}
+
+/* Tables */
+table {
+    font-family: "Times New Roman", serif;
+    font-size: 12pt;
+    border-collapse: collapse;
+    width: 100%;
+}
+
+th, td {
+    border: 1px solid black;
+    padding: 6px;
+}
+
+th {
+    font-weight: bold;
+    background-color: white;
+}
+
+/* Figures */
+img {
+    display: block;
+    max-width: 100%;
+    margin: 10px auto;
+}
+
+/* Code */
+pre, code {
+    font-family: Consolas, monospace;
+    font-size: 10pt;
+    color: black;
+}
+
+/* PDF page formatting */
+@page {
+    size: A4;
+    margin: 2.54cm;
+}
